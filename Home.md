@@ -57,35 +57,35 @@ There are several mounting positions fro electronics on the JECCbot mini. The re
 ## Arduino Uno or Mega on top side
 
 There is a mounting position for one Arduino Uno or Mega on the top side of the robot. Use six M3 screws and nuts with distance bolts.
-![JECCbot mini 0.2 mounting](https://generationmake.github.io/JECCbot_mini/images/mounting/ 	jeccbot_mini_mounting_arduino_top.png)
+![JECCbot mini 0.2 mounting](https://generationmake.github.io/JECCbot_mini/images/mounting/jeccbot_mini_mounting_arduino_top.png)
 
 ## Arduino Uno or Mega on bottom side
 
 There is an alternative mounting position for one Arduino Uno or Mega on the bottom side of the robot to keep the top side clear for other boards. Use six M3 screws and nuts with distance bolts.
-![JECCbot mini 0.2 mounting](https://generationmake.github.io/JECCbot_mini/images/mounting/ 	jeccbot_mini_mounting_arduino_bottom.png)
+![JECCbot mini 0.2 mounting](https://generationmake.github.io/JECCbot_mini/images/mounting/jeccbot_mini_mounting_arduino_bottom.png)
 
 ## Raspberry Pi Model B
 
 There is a mounting position for one Raspberry Pi Model A or B (the big one) on the top side of the robot. Use four M2.5 screws and nuts with distance bolts.
-![JECCbot mini 0.2 mounting](https://generationmake.github.io/JECCbot_mini/images/mounting/ 	jeccbot_mini_mounting_raspberry_pi.png)
+![JECCbot mini 0.2 mounting](https://generationmake.github.io/JECCbot_mini/images/mounting/jeccbot_mini_mounting_raspberry_pi.png)
 
 ## Adafruit 9-DOF Absolute Orientation IMU Fusion Breakout - BNO055 (Adafruit 2472)
 
 There is a mounting position for one Adafruit 9-DOF Absolute Orientation IMU Fusion Breakout - BNO055 (Adafruit 2472) on the top side of the robot. Use four M2 screws and nuts with distance bolts.
-![JECCbot mini 0.2 mounting](https://generationmake.github.io/JECCbot_mini/images/mounting/ 	jeccbot_mini_mounting_9dof_adafruit_2472.png)
+![JECCbot mini 0.2 mounting](https://generationmake.github.io/JECCbot_mini/images/mounting/jeccbot_mini_mounting_9dof_adafruit_2472.png)
 
 ## Adafruit Ultimate GPS Breakout - 66 channel w/10 Hz updates (Adafruit 746)
 
 There is a mounting position for one Adafruit Ultimate GPS Breakout - 66 channel w/10 Hz updates (Adafruit 746) on the top side of the robot. Use two M2 screws and nuts with distance bolts.
-![JECCbot mini 0.2 mounting](https://generationmake.github.io/JECCbot_mini/images/mounting/ 	jeccbot_mini_mounting_gps_adafruit_746.png)
+![JECCbot mini 0.2 mounting](https://generationmake.github.io/JECCbot_mini/images/mounting/jeccbot_mini_mounting_gps_adafruit_746.png)
 
 ## DJI Naza-m V2 GPS
 
 There is a mounting position for one DJI Naza-m V2 GPS receiver on the top side of the robot. Use four M3 screws and nuts.
-![JECCbot mini 0.2 mounting](https://generationmake.github.io/JECCbot_mini/images/mounting/ 	jeccbot_mini_mounting_gps_dji_naza_m.png)
+![JECCbot mini 0.2 mounting](https://generationmake.github.io/JECCbot_mini/images/mounting/jeccbot_mini_mounting_gps_dji_naza_m.png)
 
 ## Expansion grid
 
 There are several mounting holes reserved for expansion on the top side of the robot. They have a grid of 25 mm x 50 mm. You can mount some standard sections on them Use M6 screws and nuts. There are undercuts to hold the nuts.
-![JECCbot mini 0.2 mounting](https://generationmake.github.io/JECCbot_mini/images/mounting/ 	jeccbot_mini_mounting_grid.png)
+![JECCbot mini 0.2 mounting](https://generationmake.github.io/JECCbot_mini/images/mounting/jeccbot_mini_mounting_grid.png)
 
