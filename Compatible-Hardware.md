@@ -21,7 +21,7 @@ any switch for a 22 mm hole
 
 There exist different rollerwheels with different over all heights. The most common heights are 75 mm, 100 mm and 125 mm. For the standard configuration of the JECCbot mini a height of 100 mm is required.
 
-100 mm Roller Wheels
+### 100 mm Roller Wheels
 
 | Manufacturer | Partnumber | source |
 | --- | --- | --- |
